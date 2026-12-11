@@ -1,0 +1,299 @@
+<!doctype html><html lang="ko"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>JJTV 홈페이지</title>
+<meta name="description" content="JJTV 공식 홈페이지 · The House of Jjoyeun"><meta name="claude:search" content="2000년대 개인 홈페이지처럼 만든 THE HOUSE OF JJOYEUN 팬사이트. 핑크 체크 배경 위에 로고, 흐르는 공지, 메뉴, 새 영상, 캐릭터 소개, 인형들의 비밀게시판, 방명록, 긴 광고 배너가 있고 배너를 누르면 버디버디풍 「인형 사귀기」 쪽지 채팅창이 뜬다. 마우스 커서는 나비와 반짝이. 싸이월드나 옛 캐릭터 공식 사이트 같은 Y2K 레트로 웹 디자인.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Gaegu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a fan homepage made in 2009, sweet and slightly eerie
+   IDEA a 00s personal homepage (frames, marquee, banner ads, popup chat, guestbook) for JJTV
+   PICTURE the new-video box: a pink CRT TV with a play button, LOADING 99% beneath
+   COLOUR tiled pink check ground, hot pink frame, cream panels, lilac + mint accents
+   TYPE hand-lettered logo image + Gaegu text + DotGothic16 pixel labels
+   LAYOUT the owner's sketch: top bar, logo, marquee, menu, new video, then characters | secret board + guestbook, then ad banners */
+:root{color-scheme:light;--hot:#e2558f;--deep:#7a2848;--cream:#fff7fb;--lil:#c9b6f2;--ink:#4a2236;--line:#f0bcd3}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);font:17px/1.5 "Gaegu","Apple SD Gothic Neo",sans-serif;background-color:#ffd6e7;background-image:linear-gradient(45deg,#ffc2dc 25%,transparent 25%,transparent 75%,#ffc2dc 75%),linear-gradient(45deg,#ffc2dc 25%,transparent 25%,transparent 75%,#ffc2dc 75%);background-size:40px 40px;background-position:0 0,20px 20px;overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding:18px max(3vw,16px,env(safe-area-inset-right,0px)) 30px max(3vw,16px,env(safe-area-inset-left,0px))}
+.site{background:var(--cream);border:4px solid var(--hot);border-radius:18px;box-shadow:6px 6px 0 var(--deep);overflow:hidden}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:6px 14px;background:var(--deep);color:#ffe3ef;font:13px "DotGothic16",monospace}
+.top a{color:#ffe3ef;text-decoration:none;margin-right:10px;white-space:nowrap}
+.bgm{display:flex;align-items:center;gap:6px;white-space:nowrap}
+.bgm button{cursor:pointer;font:12px "DotGothic16",monospace;background:#ffe3ef;color:var(--deep);border:0;border-radius:999px;padding:1px 9px}
+header{position:relative;padding:20px 20px 14px;background:linear-gradient(#ffeaf3,#ffc9df);border-bottom:3px dashed var(--hot);display:flex;align-items:center;gap:16px}
+.logo{margin:0;line-height:1}
+.sub{font:14px "DotGothic16",monospace;color:var(--deep);margin-top:6px}
+.bunny{width:96px;flex:none;align-self:flex-end;margin-bottom:-14px;filter:drop-shadow(3px 3px 0 #fff) drop-shadow(2px 2px 0 rgba(122,40,72,.35))}
+.date{position:absolute;right:18px;bottom:12px;font:15px "DotGothic16",monospace;color:var(--deep);background:#fff;border:2px solid var(--hot);border-radius:6px;padding:1px 8px}
+.mq{background:var(--hot);color:#fff;font:14px "DotGothic16",monospace;overflow:hidden;white-space:nowrap;padding:5px 0}
+.mq span{display:inline-block;padding-left:100%;animation:mq 22s linear infinite}
+@keyframes mq{to{transform:translateX(-100%)}}
+nav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding:10px;background:#ffe3ef;border-bottom:2px solid var(--line)}
+nav a{font:15px "DotGothic16",monospace;color:var(--deep);text-decoration:none;background:linear-gradient(#fff,#ffd0e3);border:2px solid var(--hot);border-radius:999px;padding:4px 14px;box-shadow:0 3px 0 var(--hot)}
+nav a:hover{background:linear-gradient(#fff,var(--lil))}
+.body{padding:14px}
+.box{background:#fff;border:2px solid var(--line);border-radius:12px;overflow:hidden}
+.box h3{margin:0;padding:5px 10px;font:15px "DotGothic16",monospace;color:#fff;background:repeating-linear-gradient(90deg,var(--hot) 0 12px,#ea6fa0 12px 24px)}
+.box .in{padding:12px}
+.sec{scroll-margin-top:10px}
+.video{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:16px;align-items:center}
+.tvlink{position:relative;display:block;border-radius:10px;overflow:hidden;border:3px solid #fff;outline:2px solid var(--hot);box-shadow:4px 4px 0 var(--deep)}
+.tvlink img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.pl{position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px 0 0 -27px;display:grid;place-items:center;border-radius:50%;background:rgba(226,85,143,.88);border:3px solid #fff;color:#fff;font-size:20px;padding-left:4px;opacity:0;transition:opacity .2s,transform .2s;transform:scale(.85)}
+.tvlink:hover .pl,.tvlink:focus-visible .pl{opacity:1;transform:scale(1)}
+.vinfo .ep{font:13px "DotGothic16",monospace;color:var(--hot)}
+.vinfo h2{margin:2px 0 6px;font-size:28px;line-height:1.15}
+.vinfo p{margin:0 0 10px;font-size:17px}
+.load{display:flex;align-items:center;gap:8px;font:13px "DotGothic16",monospace;color:var(--deep);margin:8px 0 12px}
+.bar{flex:1;height:14px;border:2px solid var(--deep);border-radius:4px;background:#fff;overflow:hidden}
+.bar i{display:block;height:100%;width:99%;background:repeating-linear-gradient(-45deg,var(--hot) 0 8px,#f7a8c8 8px 16px)}
+.btn{display:inline-block;cursor:pointer;text-decoration:none;color:var(--ink);background:linear-gradient(#fff,#ffc9df);border:2px solid var(--hot);border-radius:999px;padding:4px 16px;box-shadow:0 3px 0 var(--hot);font:700 17px "Gaegu",sans-serif}
+.btn:active{transform:translateY(3px);box-shadow:none}
+.past{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.past span{font:12px "DotGothic16",monospace;background:#ffe3ef;border:1px solid var(--line);border-radius:6px;padding:2px 7px}
+.new{font:11px "DotGothic16",monospace;background:#ff2d6f;color:#fff;border-radius:3px;padding:0 4px;margin-left:4px;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:.2}}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px;margin-top:14px}
+.rcol{display:grid;gap:14px;align-content:start}
+.chars{display:grid;gap:10px}
+.logo img{display:block;height:clamp(64px,14vw,118px);width:auto;max-width:100%;filter:drop-shadow(0 2px 3px rgba(122,40,72,.25))}
+.ch{display:grid;grid-template-columns:116px minmax(0,1fr);gap:14px;align-items:center;border-bottom:1px dashed var(--line);padding-bottom:14px}
+.ch:last-child{border-bottom:0;padding-bottom:0}
+.ph{width:116px;height:150px;border-radius:10px;border:3px solid #fff;outline:2px solid var(--line);overflow:hidden;background:repeating-linear-gradient(45deg,#ffe3ef 0 10px,#fff 10px 20px);transform:rotate(-2deg)}
+.ch:nth-child(2) .ph{transform:rotate(2deg)}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.ph svg{width:100%;height:100%}
+.ch b{font-size:21px;color:var(--deep)}
+.ch .tag{display:inline-block;font:12px "DotGothic16",monospace;color:#fff;background:var(--hot);border-radius:4px;padding:0 6px;margin-left:6px;vertical-align:3px}
+.ch p{margin:4px 0 0;font-size:17px;line-height:1.4}
+.ch s{color:#b07a92}
+.posts{list-style:none;margin:0;padding:0}
+.posts li{border-bottom:1px dashed var(--line)}
+.posts button{all:unset;cursor:pointer;display:flex;justify-content:space-between;gap:8px;width:100%;padding:7px 2px;font-size:16px}
+.posts .au{font:12px "DotGothic16",monospace;color:#b07a92;white-space:nowrap}
+.posts .body2{padding:2px 6px 10px;font-size:16px;color:var(--deep)}
+.pw{display:flex;gap:6px;padding:0 6px 10px}
+.pw input{flex:1}
+[hidden]{display:none!important}
+input,textarea{font:16px "Gaegu",sans-serif;color:var(--ink);width:100%;border:2px solid var(--line);border-radius:8px;padding:5px 8px;background:#fffafc}
+.gb{list-style:none;margin:0;padding:0}
+.gb li{border-bottom:1px dashed var(--line);padding:7px 2px;font-size:16px}
+.gb .who{font-weight:700;color:var(--hot)}
+.gb .del{color:#b8a0ad}
+.gb li{display:flex;align-items:flex-start;gap:6px}
+.gb .tx{flex:1;overflow-wrap:anywhere}
+.gb .mine .who::after{content:" (나)";font-weight:400;color:#b07a92;font-size:13px}
+.gx{all:unset;cursor:inherit;flex:none;width:20px;height:20px;display:grid;place-items:center;font:12px/1 sans-serif;color:#b07a92;border:1px solid var(--line);border-radius:50%;background:#fff}
+.gx:hover{color:#fff;background:var(--hot);border-color:var(--hot)}
+.gx:focus-visible{outline:2px solid var(--hot)}
+.own{display:flex;align-items:center;gap:6px;margin-top:8px;padding:5px 8px;font:13px "DotGothic16",monospace;color:var(--deep);background:#fff4a8;border:1px dashed var(--hot);border-radius:8px}
+.own input{width:auto;accent-color:var(--hot)}
+.gbf{display:grid;grid-template-columns:90px minmax(0,1fr) auto;gap:6px;margin-top:8px}
+.note{font:12px "DotGothic16",monospace;color:#b07a92;margin:6px 0 0}
+.adbanner{all:unset;cursor:inherit;display:block;width:100%;border:3px double var(--deep);border-radius:8px;overflow:hidden;background:#fff;box-shadow:4px 4px 0 var(--line)}
+.adbanner img{display:block;width:100%;height:auto;transition:filter .2s}
+.adbanner:hover img{filter:brightness(1.05) saturate(1.15)}
+.adbanner:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.adl{font:11px "DotGothic16",monospace;color:#b07a92;margin:12px 0 4px}
+footer{text-align:center;padding:12px;font:12px/1.6 "DotGothic16",monospace;color:#fff;background:var(--deep)}
+.pop{position:fixed;z-index:9;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));width:min(380px,calc(100vw - 32px));background:#d7eef4;border:2px solid #7fb9c9;border-radius:8px;box-shadow:5px 5px 0 rgba(43,111,134,.28);overflow:hidden;font:13px/1.45 "Gulim","굴림","Dotum","돋움","Apple SD Gothic Neo",sans-serif;color:#24505e}
+.pop .tb{display:flex;align-items:center;gap:6px;background:linear-gradient(#eefafd,#a9dbe7 55%,#8fcfdf);color:#1f5f73;font-weight:700;padding:4px 5px 4px 8px;border-bottom:1px solid #7fb9c9}
+.pop .tb .ttl{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 1px 0 #fff}
+.pop .wb{display:flex;gap:2px}
+.pop .wb i,.pop .wb button{all:unset;display:grid;place-items:center;width:17px;height:15px;font:700 10px/1 sans-serif;font-style:normal;color:#fff;border:1px solid #fff;border-radius:3px;background:linear-gradient(#8ccfe0,#4a9ab4)}
+.pop .wb button{cursor:inherit;background:linear-gradient(#f59ab9,#d9467d)}
+.pop .frm{margin:6px;background:#eef8fb;border:1px solid #a7d3df;border-radius:6px;overflow:hidden}
+.pop .from{display:flex;align-items:center;gap:6px;padding:6px 8px;border-bottom:1px solid #a7d3df;background:linear-gradient(#fff,#e4f4f8)}
+.pop .from b{color:#d9467d;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pop .from .tm{margin-left:auto;color:#6a9aa8;font-size:11px;white-space:nowrap}
+.chat{display:grid;grid-template-columns:minmax(0,1fr) 78px;gap:6px;padding:6px}
+.log{height:230px;overflow-y:auto;padding:8px;display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid #a7d3df;border-radius:4px}
+.side{border:1px solid #a7d3df;border-radius:4px;background:linear-gradient(#fff0f6,#e9f6ff);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:4px;overflow:hidden;position:relative}
+.side img{width:100%;height:auto}
+.side .st{position:absolute;top:4px;left:0;right:0;text-align:center;font-size:10px;color:#d9467d;line-height:1.3}
+.sys{align-self:center;font-size:12px;color:#5f8f9e;text-align:center}
+.msg{max-width:88%;padding:4px 9px;border-radius:4px;font-size:13px;line-height:1.45;overflow-wrap:anywhere}
+.msg .nk{display:block;font-size:11px;font-weight:700;margin-bottom:1px}
+.them{align-self:flex-start;background:#f2fbfd;border:1px solid #9fd3e0}
+.them .nk{color:#d9467d}
+.me{align-self:flex-end;background:#fff0f6;border:1px solid #f3a7c4}
+.me .nk{color:#3f8aa3;text-align:right}
+.spam{align-self:flex-start;background:#fffbe0;border:1px dashed #e7b84a;color:#b04a1a}
+.chat form{grid-column:1/-1;display:flex;gap:4px}
+.chat form input{flex:1;font:13px "Gulim","굴림","Dotum",sans-serif;border:1px solid #a7d3df;border-radius:3px;background:#fff;padding:4px 6px}
+.xb{all:unset;cursor:inherit;font:12px "Gulim","굴림","Dotum",sans-serif;color:#1f5f73;padding:3px 10px;border:1px solid #7fb9c9;border-radius:4px;background:linear-gradient(#fff,#d3edf3);white-space:nowrap}
+.xb:hover{background:linear-gradient(#fff,#bfe6ef)}
+.xb:active{background:#bfe6ef}
+.xb:focus-visible{outline:2px solid #d9467d}
+.btns{display:flex;gap:4px;padding:0 6px 6px}
+.btns .r{margin-left:auto}
+.tk{margin:0 6px 6px;border:1px solid #a7d3df;border-radius:4px;background:#fff;overflow:hidden;white-space:nowrap;color:#3f8aa3;font-size:12px;padding:3px 0}
+.tk span{display:inline-block;padding-left:100%;animation:mq 16s linear infinite}
+html,body{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cg stroke='%237a2848' stroke-width='1.4'%3E%3Cpath d='M15 14C9 3 2 5 3 11s7 6 12 4z' fill='%23ff9cc2'/%3E%3Cpath d='M17 14c6-11 13-9 12-3s-7 6-12 4z' fill='%23c9b6f2'/%3E%3Cpath d='M15 17c-6 1-9 6-6 9s6-2 6-8z' fill='%23ffc2dc'/%3E%3Cpath d='M17 17c6 1 9 6 6 9s-6-2-6-8z' fill='%23e6dcff'/%3E%3Cpath d='M16 10v15' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpath d='M16 10l-3-6M16 10l3-6' fill='none'/%3E%3C/g%3E%3C/svg%3E") 16 12,auto}
+a,button,.posts button,.adbanner,.xb,.btn,nav a,input,textarea{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28'%3E%3Cpath d='M14 1l3 9 10 4-10 4-3 9-3-9-10-4 10-4z' fill='%23fff4a8' stroke='%23e2558f' stroke-width='1.6' stroke-linejoin='round'/%3E%3Ccircle cx='14' cy='14' r='2.2' fill='%23ff9cc2'/%3E%3C/svg%3E") 14 14,pointer}
+input,textarea{cursor:text}
+.spk{position:fixed;z-index:20;pointer-events:none;width:12px;height:12px;margin:-6px 0 0 -6px;animation:spk .8s ease-out forwards}
+.spk::before{content:"";position:absolute;inset:0;background:var(--c,#ff9cc2);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+@keyframes spk{from{opacity:1;transform:translate(0,0) scale(1)}to{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.3) rotate(90deg)}}
+@media(max-width:720px){.video,.two{grid-template-columns:minmax(0,1fr)}header{padding-top:34px}.date{top:8px;right:10px;bottom:auto;font-size:12px}.gbf{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:440px){.bunny{width:64px}header{gap:10px}}
+@media(prefers-reduced-motion:reduce){.spk{display:none}.mq span,.new,.tk span{animation:none}.mq span{padding-left:12px}}
+</style>
+
+<div class="wrap"><div class="site">
+<div class="top"><div><a href="#home">홈</a><a href="#chars">사이트맵</a><a href="#guestbook">★즐겨찾기 추가</a></div><div class="bgm">♪ <span id="bgmTxt">브람스 자장가 (오르골)</span> <button id="play" aria-label="BGM 재생">▶ 재생</button></div></div>
+
+<header id="home" class="sec">
+<img class="bunny" src="doll.webp" alt="분홍 드레스를 입은 갈색 웨이브 머리 인형">
+<div><h1 class="logo"><img src="logo2.webp" alt="The House of Jjoyeun"></h1><div class="sub">JJTV OFFICIAL HOMEPAGE</div></div>
+<div class="date">2009.06.14</div>
+</header>
+<div class="mq"><span>★ 第四話 「채널을 돌리지 마세요」 업데이트!! ★ 방명록에 발자국 남겨주세요~ ♡ ★ 비밀게시판은 인형들만 볼 수 있어요 ★ 오늘도 힐링되는 하루 보내세요 ☽</span></div>
+<nav><a href="#home">홈</a><a href="#video">새 영상</a><a href="#chars">캐릭터 소개</a><a href="#secret">비밀게시판</a><a href="#guestbook">방명록</a></nav>
+
+<div class="body">
+<section class="box sec" id="video"><h3>▶ 새 영상</h3><div class="in"><div class="video">
+<a class="tvlink" href="https://youtu.be/bvM7cuRF2gY" target="_blank" rel="noopener" aria-label="유튜브에서 새 영상 보기">
+<img src="thumb4.webp" alt="JJTV REC 004 썸네일: Is the World Still Beautiful? 분홍 드레스 인형과 옛날 TV"><span class="pl" aria-hidden="true">▶</span></a>
+<div class="vinfo">
+<div class="ep">第四話 · REC 004 <span class="new">NEW</span></div>
+<h2>채널을 돌리지 마세요</h2>
+<p>JJTV 정규 방송, 지금 시작합니다.<br>세상은 여전히 아름답습니까?</p>
+<div class="load">LOADING... <div class="bar"><i></i></div> 99%</div>
+<a class="btn" href="https://youtu.be/bvM7cuRF2gY" target="_blank" rel="noopener">▶ 유튜브에서 보기</a>
+<div class="past"><span>第壱話 평범한 일상 힐링 브이로그</span><span>第弐話 My Ideal Self</span><span>第参話 당장 그 집에서 나와</span></div>
+</div></div></div></section>
+
+<div class="two">
+<section class="box sec" id="chars"><h3>♡ 캐릭터 소개</h3><div class="in chars" id="charList"></div></section>
+<div class="rcol">
+<section class="box sec" id="secret"><h3>🔒 비밀게시판 (인형 전용)</h3><div class="in"><ul class="posts" id="posts"></ul><p class="note">※ 사람은 읽으면 안 돼요. 진짜로.</p></div></section>
+<section class="box sec" id="guestbook"><h3>✎ 방명록</h3><div class="in">
+<ul class="gb" id="gb"></ul>
+<form class="gbf" id="gf"><input id="gn" placeholder="이름" maxlength="12" aria-label="이름"><input id="gm" placeholder="발자국 남기기 ♡" maxlength="80" aria-label="방명록 내용"><button class="btn" type="submit">등록</button></form>
+<label class="own" id="ownRow" hidden><input type="checkbox" id="ownChk"> 주인 모드 · 모든 방문자에게 보이게 저장</label>
+<p class="note" id="gnote">※ 내가 쓴 글은 이 브라우저에만 남고, ✕로 지울 수 있어요.</p>
+</div></section>
+</div>
+</div>
+
+<p class="adl">AD · 광고</p>
+<button class="adbanner" data-open="random" aria-label="광고: 외로우십니까? 인형들과의 비밀만남 - 인형 사귀기 채팅 열기"><img src="banner.webp" alt=""></button>
+</div>
+
+<footer>Copyright ⓒ 2009 JJTV. All rights reserved.<br>이 홈페이지는 1024×768 해상도, Internet Explorer 6.0에 최적화되어 있습니다.</footer>
+</div></div>
+
+<div class="pop" id="pop" hidden role="dialog" aria-label="인형 사귀기 채팅">
+<div class="tb"><span aria-hidden="true">✉</span><span class="ttl">『인형 사귀기』 ♡ミ - 대화창</span><span class="wb"><i aria-hidden="true">_</i><i aria-hidden="true">□</i><button id="close" aria-label="닫기">×</button></span></div>
+<div class="frm">
+<div class="from">보낸친구 : <b id="who">상대 없음</b><span class="tm" id="tm"></span></div>
+<div class="chat"><div class="log" id="log" aria-live="polite"></div>
+<div class="side" aria-hidden="true"><span class="st">♡ 인형<br>사귀기 ♡</span><img src="doll.webp" alt=""></div>
+<form id="cf"><input id="ci" placeholder="쪽지를 입력하세요..." autocomplete="off" aria-label="메시지"><button class="xb" type="submit">보내기</button></form></div>
+</div>
+<div class="btns"><button class="xb" id="find" type="button">새 친구 찾기</button><button class="xb" id="info" type="button">친구정보</button><button class="xb r" id="close2" type="button">닫기</button></div>
+<div class="tk"><span>★ 지금 인형 사귀기 회원 99명 접속 중 ☆ 주인 몰래 만나자 ♡ ★ 오늘의 인연을 찾아보세요 ☽ ★ 비밀 대화는 주인에게 보이지 않아요 ★</span></div>
+</div>
+
+<script type="application/json" id="gbdata">[{"n":"미미","m":"주인님 오늘은 밥 먹었어요? ♡"},{"n":"JJTV 진행자","m":"채널을 돌리지 마세요~ 다음 방송도 기대해 주세요!"},{"del":1}]</script>
+<script>
+{
+
+const CH2=[
+{n:"미미",t:"단종 상태",img:"mimi.webp",alt:"분홍 드레스를 입은 갈색 머리 인형 미미",d:["시니컬한 말투의 건방진 인형.","언제나 헝클어진 머리가 포인트."]},
+{n:"이상적인 미미",t:"그런 건 없다",img:"ideal.jpg",alt:"초록 체크 원피스를 입은 금발 인형",d:["예쁘고 친절하고 어디서나 사랑받는 인형.","...그런 건 없다. 신발도 신음!"]},
+{n:"조이은",t:"폐급 주인",d:["일단 인간으로 추정 중."]}];
+const UNK='<svg viewBox="0 0 116 150" aria-label="정체불명"><rect width="116" height="150" fill="#2b2033"/><g fill="#5a4a66"><circle cx="58" cy="58" r="24"/><path d="M18 150q4-56 40-56t40 56z"/></g><text x="58" y="68" text-anchor="middle" font-family="DotGothic16,monospace" font-size="30" fill="#ff9cc2">?</text><text x="58" y="140" text-anchor="middle" font-family="DotGothic16,monospace" font-size="10" fill="#c9b6f2">HUMAN?</text></svg>';
+const face=(hair,skin,extra)=>`<svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="34" rx="22" ry="24" fill="${hair}"/><circle cx="32" cy="36" r="15" fill="${skin}"/><path d="M17 32q4-14 15-14t15 14q-7-6-15-5t-15 5z" fill="${hair}"/><circle cx="26" cy="37" r="2.4" fill="#4b2a6e"/><circle cx="38" cy="37" r="2.4" fill="#4b2a6e"/><path d="M29 44q3 2 6 0" stroke="#d2557c" stroke-width="1.6" fill="none" stroke-linecap="round"/>${extra}</svg>`;
+const CH=[
+{n:"미미",t:"화자 · 단종된 인형",d:"조이은 씨의 집에 사는 인형. 주인 대신 이야기를 들려줘요. 가끔 있어 보이는 말을 하려다 실패해요.",s:face("#8a4b2a","#ffe2d2",'<path d="M32 16l-8-5v9zM32 16l8-5v9z" fill="#f45c97"/>')},
+{n:"조이은 씨",t:"집주인",d:"현실을 꽤 버거워하고 겁도 많지만, 이상할 정도로 낙천적인 사람. 오늘은 밖에 나갔대요.",s:face("#3a2420","#ffe9dc",'<circle cx="22" cy="42" r="2.4" fill="#ffb3c8"/><circle cx="42" cy="42" r="2.4" fill="#ffb3c8"/>')},
+{n:"JJTV 진행자",t:"방송",d:"늘 웃으며 묻는 사람. \"세상은 여전히 아름답습니까?\" 채널을 돌리면 조금 무서워져요.",s:face("#f3d27a","#ffe6d6",'<rect x="44" y="40" width="4" height="14" rx="2" fill="#555"/><circle cx="46" cy="40" r="4" fill="#333"/>')},
+{n:"새 가면 선생님",t:"상담",d:"새 가면을 쓰고 질문만 하는 존재. \"미미가 되기 전에는 어디 있었나요?\"",s:`<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="34" r="20" fill="#fff" stroke="#7a2848" stroke-width="2"/><path d="M32 30l16 6-16 6z" fill="#ffb347" stroke="#7a2848" stroke-width="1.5"/><circle cx="24" cy="30" r="3" fill="#222"/></svg>`},
+{n:"친구들",t:"44통의 문자",d:"\"밥은 먹었어?\" \"보고 싶어\" \"우리 여기 있어\". 쫓아오는 줄 알았는데, 붙잡아 주는 사람들이었어요.",s:`<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="22" cy="30" r="10" fill="#d9d9d9"/><circle cx="42" cy="30" r="10" fill="#bdbdbd"/><circle cx="32" cy="42" r="11" fill="#e8e8e8"/><path d="M27 44q5 3 10 0" stroke="#e2558f" stroke-width="2" fill="none"/></svg>`}];
+const cl=document.getElementById("charList");
+CH2.forEach(c=>{const d=document.createElement("div");d.className="ch";const ph=document.createElement("div");ph.className="ph";if(c.img){const im=document.createElement("img");im.src=c.img;im.alt=c.alt;ph.appendChild(im)}else{ph.innerHTML=UNK}
+const tx=document.createElement("div");tx.innerHTML='<b></b><span class="tag"></span>';tx.querySelector("b").textContent=c.n;tx.querySelector(".tag").textContent=c.t;
+c.d.forEach(line=>{const p=document.createElement("p");p.textContent=line;tx.appendChild(p)});d.append(ph,tx);cl.appendChild(d)});
+
+const POSTS=[
+{t:"주인 또 돈 씀 거지가 꿈인 듯",a:"곰돌이",b:"택배 상자 또 왔음. 우리 옷 아님. 우리 건 언제 사줌?"},
+{t:"이새끼 왜 안 나감? 가만히 있느라 피곤함...",a:"토끼",b:"하루 종일 방에 있음. 눈도 못 깜빡이고 몇 시간째 같은 포즈. 허리 나갈 듯."},
+{t:"나도 JWY이 주인이면 좋겠다",a:"미미",b:"거긴 인형들 머리도 매일 빗겨준대... 부럽다. 내 머리 좀 봐."},
+{t:"난 그래도 주인 사랑해♡ 응 구라야",a:"익명의 인형",b:"...근데 아주 조금은 진짜일지도. 아주 조금."}];
+const pl=document.getElementById("posts");
+POSTS.forEach((p,k)=>{const li=document.createElement("li");const b=document.createElement("button");b.type="button";b.setAttribute("aria-expanded","false");const t=document.createElement("span");t.textContent="🔒 "+p.t;const a=document.createElement("span");a.className="au";a.textContent=p.a;b.append(t,a);li.appendChild(b);
+const pw=document.createElement("form");pw.className="pw";pw.hidden=true;pw.innerHTML='<input placeholder="비밀번호 (인형만 알아요)" aria-label="비밀번호"><button class="btn" type="submit">확인</button>';
+const body=document.createElement("div");body.className="body2";body.hidden=true;body.textContent=p.b;
+li.append(pw,body);pl.appendChild(li);
+b.addEventListener("click",()=>{if(!body.hidden){body.hidden=true;b.setAttribute("aria-expanded","false");return}pw.hidden=!pw.hidden;if(!pw.hidden)pw.querySelector("input").focus()});
+pw.addEventListener("submit",e=>{e.preventDefault();pw.hidden=true;body.hidden=false;b.setAttribute("aria-expanded","true");t.textContent="🔓 "+p.t})});
+
+let SEED=[];try{SEED=JSON.parse(document.getElementById("gbdata").textContent)||[]}catch(e){SEED=[]}
+let mine=[];try{mine=JSON.parse(localStorage.getItem("jjtv_gb")||"[]")}catch(e){mine=[]}
+if(!Array.isArray(mine))mine=[];
+mine=mine.filter(x=>x&&x.m).map((x,k)=>x.id?x:{n:x.n,m:x.m,id:"m"+Date.now()+"_"+k});
+const saveMine=()=>{try{localStorage.setItem("jjtv_gb",JSON.stringify(mine.slice(-30)))}catch(e){}};
+const gb=document.getElementById("gb"),gnote=document.getElementById("gnote"),ownRow=document.getElementById("ownRow"),ownChk=document.getElementById("ownChk");
+let owner=false,art=null,saving=false;
+const xbtn=(label,fn)=>{const b=document.createElement("button");b.type="button";b.className="gx";b.textContent="✕";b.setAttribute("aria-label",label);b.disabled=saving;b.addEventListener("click",fn);return b};
+const row=(x)=>{const li=document.createElement("li");const tx=document.createElement("span");tx.className="tx";if(x.del){li.className="del";tx.textContent="관리자에 의해 삭제된 글입니다."}else{const w=document.createElement("span");w.className="who";w.textContent=x.n+" : ";tx.append(w,document.createTextNode(x.m))}li.appendChild(tx);return li};
+function drawGB(){gb.innerHTML="";
+mine.slice().reverse().forEach(x=>{const li=row(x);li.classList.add("mine");li.appendChild(xbtn("내 글 삭제",()=>{if(!confirm("이 글을 지울까요?"))return;mine=mine.filter(y=>y.id!==x.id);saveMine();drawGB()}));gb.appendChild(li)});
+SEED.forEach((x,k)=>{const li=row(x);if(owner)li.appendChild(xbtn("모든 방문자 화면에서 삭제",()=>{if(saving||!confirm("모든 방문자 화면에서 이 글을 지울까요?"))return;const next=SEED.slice();next.splice(k,1);publishGB(next)}));gb.appendChild(li)})}
+async function publishGB(next){if(saving||!art)return;saving=true;gnote.textContent="저장 중이에요... 잠시만요";drawGB();
+try{const r=await fetch("index.html",{cache:"no-store"});if(!r.ok)throw{code:"fetch"};const src=await r.text();
+const A="<scr"+'ipt type="application/json" id="gbdata">',i0=src.indexOf(A),i1=i0<0?-1:src.indexOf("</scr"+"ipt>",i0);
+if(i0<0||i1<0)throw{code:"fetch"};
+await art.publish(src.slice(0,i0+A.length)+JSON.stringify(next).replace(/</g,"\\u003c")+src.slice(i1));
+gnote.textContent="저장됐어요! 페이지가 새로고침돼요 ♡"}
+catch(e){saving=false;const c=e&&e.code;gnote.textContent=c==="conflict"?"다른 곳에서 먼저 수정돼서 새로고침할게요.":["not_writer","not_granted","capability_disabled","not_declared","consent_required"].includes(c)?"이 화면에서는 모두에게 저장할 수 없어요.":"저장에 실패했어요. 잠시 후 다시 해 주세요.";drawGB()}}
+drawGB();
+document.getElementById("gf").addEventListener("submit",e=>{e.preventDefault();if(saving)return;const n=document.getElementById("gn").value.trim()||"익명",m=document.getElementById("gm").value.trim();if(!m)return;
+if(owner&&ownChk.checked){document.getElementById("gm").value="";publishGB([{n,m},...SEED]);return}
+mine.push({n,m,id:"m"+Date.now()});saveMine();document.getElementById("gm").value="";drawGB()});
+(async()=>{try{if(!window.claude||!claude.use)return;const [a,u]=await Promise.all([claude.use("artifact"),claude.use("user")]);if(!a||!u)return;if(!(await u.canEdit()))return;art=a;owner=true;ownRow.hidden=false;ownChk.checked=true;gnote.textContent="※ 주인 모드: 체크하고 쓰면 모두에게 보여요. 모든 글을 ✕로 지울 수 있어요.";drawGB()}catch(e){}})();
+
+const P={
+spam:{name:"♥외로우십니까♥",tag:"광고",spam:1,lines:["♥외로우십니까?♥ 인/형/들/과/의 비/밀/만/남 ♡ 주인 몰래 만나자~ 지금 바로 접@속 99%"],bye:"『♥외로우십니까♥』님이 대화방을 나갔습니다."},
+mimi:{name:"『ㄴr는ㅁiㅁi』♡ミ",tag:"단종 인형",lines:["...뭐야. 너.","나한테 말 걸지 마. 상처받기 싫으면.","피식- ...웃기네. 근데 쪼금 반갑긴 하다.","주인한텐 비밀이야. ...알았지? 약속해."],bye:"『ㄴr는ㅁiㅁi』♡ミ님이 대화방을 나갔습니다."},
+ideal:{name:"『완벽한ㅁiㅁi』☆",tag:"이상적인 인형",lines:["안녕~?♡ 나 예쁘지? 다들 그러던데ㅎ","...거짓말이야. 사실 나 신발 혼자 못 벗어.","그래도 웃어야 돼. 인형이니까.","...근데 너는 안 웃어도 돼. 그거 말해주고 싶었어."],bye:"『완벽한ㅁiㅁi』☆님이 대화방을 나갔습니다."},
+jjtv:{name:"JJTV ☎",tag:"방송",lines:["딩동- 정규 방송 시간입니다 ♡","너. 아까부터 채널 돌리려고 했지?","후훗... 안 돼. 넌 이미 내 시청자니까.","다음 방송에서 보자. ...꼭."],bye:"방송이 잠시 중단되었습니다."},
+user:{name:"user_0614",tag:"비 오는 날",lines:["2009.06.14 PM 08:27","...기억나?","그날 너, TV 앞에서 울고 있었잖아.","지금은... 괜찮은 거지?"],bye:"『user_0614』님이 대화방을 나갔습니다."},
+anon:{name:"『곰돌ol』ミ",tag:"밥",lines:["밥은 먹었냐.","...걱정해서 묻는 거 아니거든.","그냥. 궁금해서.","...보고 싶었다고. 됐냐."],bye:"『곰돌ol』ミ님이 대화방을 나갔습니다."}};
+const KEYS=Object.keys(P);
+const pop=document.getElementById("pop"),log=document.getElementById("log"),who=document.getElementById("who"),ci=document.getElementById("ci");
+let cur=null,i=0,busy=false,last="";
+const add=(t,c)=>{const d=document.createElement("div");d.className=c;if(c!=="sys"){const k=document.createElement("span");k.className="nk";k.textContent=c.split(" ").includes("me")?"나 ♡":(cur?cur.name:"");d.appendChild(k)}d.appendChild(document.createTextNode(t));log.appendChild(d);log.scrollTop=log.scrollHeight};
+const tm=document.getElementById("tm");
+const say=(t,c,ms)=>new Promise(r=>setTimeout(()=>{add(t,c);r()},ms));
+async function connect(key){if(busy)return;busy=true;log.innerHTML="";who.textContent="찾는 중...";add("인형 친구를 찾고 있어요...","sys");tm.textContent="";
+if(!key||key==="random"){do{key=KEYS[Math.floor(Math.random()*KEYS.length)]}while(key===last)}last=key;cur=P[key];i=0;
+await say("공통 관심사: "+cur.tag,"sys",1100);who.textContent=cur.name;const dt=new Date();tm.textContent="(06-14 "+String(dt.getHours()).padStart(2,"0")+":"+String(dt.getMinutes()).padStart(2,"0")+")";
+await say(cur.lines[i++],cur.spam?"msg spam":"msg them",700);busy=false}
+document.querySelectorAll("[data-open]").forEach(b=>b.addEventListener("click",()=>{pop.hidden=false;connect(b.dataset.open)}));
+document.getElementById("find").addEventListener("click",()=>connect());
+const hide=()=>{pop.hidden=true};document.getElementById("close").addEventListener("click",hide);document.getElementById("close2").addEventListener("click",hide);
+document.getElementById("info").addEventListener("click",()=>{add(cur?("친구정보 : "+cur.name+" / 관심사 "+cur.tag+" / 상태: 주인 몰래 접속 중"):"아직 대화 중인 친구가 없어요.","sys")});
+document.getElementById("cf").addEventListener("submit",async e=>{e.preventDefault();const t=ci.value.trim();if(!t||busy)return;ci.value="";add(t,"msg me");
+if(!cur){add("'새 친구 찾기'를 눌러주세요.","sys");return}
+busy=true;
+if(cur.spam){await say("...스팸이었다. 씁쓸하다.","sys",600);await say(cur.bye,"sys",700);cur=null;who.textContent="상대 없음";busy=false;return}
+if(i<cur.lines.length)await say(cur.lines[i++],"msg them",900);
+if(i>=cur.lines.length){await say(cur.bye,"sys",1100);cur=null;who.textContent="상대 없음"}
+busy=false});
+
+const N={C4:261.63,D4:293.66,E4:329.63,F4:349.23,G4:392,A4:440,B4:493.88,C5:523.25};
+const SONG="E4.5 E4.5 G4 2 E4.5 E4.5 G4 2 E4.5 G4.5 C5 1 B4 1.5 A4.5 A4 1 G4 1 D4.5 E4.5 F4 1 D4 1 D4.5 E4.5 F4 2 D4.5 F4.5 B4.5 A4.5 G4 1 B4 1 C5 2 C4.5 C4.5 C5 2 A4.5 F4.5 G4 2 E4.5 C4.5 F4 1 G4 1 A4 1 G4 2 C4.5 C4.5 C5 2 A4.5 F4.5 G4 2 E4.5 C4.5 F4 1 E4.5 D4.5 C4 3";
+const notes=[];{const t=SONG.split(" ");for(let k=0;k<t.length;k++){const m=t[k].match(/^([A-G]\d)(\.5)?$/);if(m&&m[2])notes.push([m[1],.5]);else if(m)notes.push([m[1],parseFloat(t[++k])])}}
+{let lt=0;const cols=["#ff9cc2","#fff4a8","#c9b6f2","#a9e6ff","#fff"];const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+if(!rm)addEventListener("pointermove",e=>{if(e.pointerType!=="mouse")return;const n=performance.now();if(n-lt<45)return;lt=n;const d=document.createElement("i");d.className="spk";d.style.left=e.clientX+"px";d.style.top=e.clientY+"px";d.style.setProperty("--c",cols[Math.floor(Math.random()*cols.length)]);d.style.setProperty("--dx",(Math.random()*24-12)+"px");d.style.setProperty("--dy",(Math.random()*20+8)+"px");document.body.appendChild(d);setTimeout(()=>d.remove(),850)},{passive:true})}
+let ac=null,timer=null,playing=false;const pb=document.getElementById("play"),bt=document.getElementById("bgmTxt");
+function tone(fr,t0){const o=ac.createOscillator(),o2=ac.createOscillator(),g=ac.createGain(),g2=ac.createGain();o.frequency.value=fr*2;o2.frequency.value=fr*4.02;g.gain.setValueAtTime(0,t0);g.gain.linearRampToValueAtTime(.18,t0+.005);g.gain.exponentialRampToValueAtTime(.001,t0+1.4);g2.gain.value=.25;o.connect(g);o2.connect(g2);g2.connect(g);g.connect(ac.destination);o.start(t0);o2.start(t0);o.stop(t0+1.5);o2.stop(t0+1.5)}
+function loop(){if(!playing)return;let t=ac.currentTime+.05;for(const[n,d]of notes){tone(N[n],t);t+=d*.42}timer=setTimeout(loop,(t-ac.currentTime)*1000+400)}
+pb.addEventListener("click",()=>{try{if(!ac)ac=new (window.AudioContext||window.webkitAudioContext)();if(ac.state==="suspended")ac.resume();playing=!playing;if(playing){pb.textContent="■ 정지";bt.textContent="재생 중 ♪ 브람스 자장가";loop()}else{clearTimeout(timer);pb.textContent="▶ 재생";bt.textContent="브람스 자장가 (오르골)"}}catch(e){bt.textContent="소리를 켤 수 없어요"}});
+}
+</script>
+
+</body></html>
